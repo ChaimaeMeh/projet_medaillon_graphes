@@ -1,0 +1,24 @@
+# Ignorer les dossiers de données générés
+/data/bronze/
+/data/silver/
+/data/gold/
+/data/raw/
+/data/seed/
+
+# Ignorer les environnements virtuels
+/venv/
+/venv_gx/
+
+# Ignorer les logs d'Airflow
+/logs/
+/tmp/
+/*.log
+
+# Ignorer les fichiers pycache
+__pycache__/
+*.py[cod]
+
+# Ignorer les fichiers système
+.DS_Store
+*.swp
+*.swo
